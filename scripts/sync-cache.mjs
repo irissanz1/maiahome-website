@@ -28,6 +28,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 // Escribe directo a la cache empaquetada del sitio (respaldo cuando Beds24 no responde).
 const OUT_DIR = join(__dirname, "..", "data");
 const CACHE_FILE = join(OUT_DIR, "beds24-cache.json");
+const DEPS_FILE = join(OUT_DIR, "beds24-deps.json");
 const SYNC_MONTHS = Number(process.env.SYNC_MONTHS || 12);
 const CHUNK_DAYS = 90;
 const RESUME = process.env.RESUME === "1" || process.env.RESUME === "true";
@@ -160,6 +161,14 @@ async function main() {
 
   const properties = await fetchProperties();
   console.log(`Propiedades encontradas: ${properties.length}`);
+
+  // Grafo de dependencias para la verificación EN VIVO del sitio (lib/beds24-live.ts
+  // reconstruye la noche de "hoy" que Beds24 suelta después de las 18:00 de México).
+  {
+    const { inc, reqs } = buildDepGraph(properties);
+    await mkdir(OUT_DIR, { recursive: true });
+    await writeFile(DEPS_FILE, JSON.stringify({ inc, reqs }, null, 2) + "\n");
+  }
 
   // Metadatos (IDs/nombres) — se escriben YA, aunque el calendario tarde.
   const propertiesMeta = properties.map((prop) => ({

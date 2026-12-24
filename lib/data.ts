@@ -1,7 +1,7 @@
 import { cache } from "react";
 import { sanity } from "./sanity";
 import { MARKETS, type MarketId } from "./market";
-import { liveCalendarsForRooms } from "./beds24-live";
+import { liveCalendars, mergeLive } from "./beds24-live";
 import type { Property, Review } from "./types";
 // Snapshot de la caché de Beds24 (empaquetado con la app para poder desplegar).
 // Se actualiza corriendo: npm run refresh-cache
@@ -269,7 +269,7 @@ function isoPlusDays(n: number): string {
 
 /**
  * Sobrepone disponibilidad y precios EN VIVO desde Beds24 (una sola llamada para
- * TODOS los deptos, ~1 crédito, cacheada 90s). Fuente única, sin triangular.
+ * TODOS los deptos, 1 crédito, compartida máx. 90 s — ver lib/beds24-live.ts).
  * `checkout` opcional extiende la ventana para cubrir la búsqueda; si Beds24 no
  * responde, se conserva la cache base empaquetada como respaldo.
  */
@@ -278,27 +278,18 @@ export async function withLiveAvailability(
   checkout?: string
 ): Promise<Property[]> {
   if (props.length === 0) return props;
-  const start = isoPlusDays(0);
-  const base = isoPlusDays(45); // cubre la escasez "próx. 45 días"
-  const end = checkout && checkout > base ? checkout : base;
-  const live = await liveCalendarsForRooms(
-    props.map((p) => p.beds24RoomId),
-    start,
-    end
-  );
+  const live = await liveCalendars(checkout);
   if (!live) return props; // respaldo: cache base
   return props.map((p) => {
-    const m = live[p.beds24RoomId];
-    if (!m || Object.keys(m).length === 0) return p;
-    const calendar = { ...p.calendar, ...m };
-    const prices = Object.values(calendar)
+    const merged = mergeLive(p, live);
+    if (merged === p) return p;
+    const prices = Object.values(merged.calendar)
       .map((x: any) => x.price)
       .filter((v: any) => typeof v === "number");
     return {
-      ...p,
-      calendar,
+      ...merged,
       precioDesde: prices.length ? Math.min(...(prices as number[])) : p.precioDesde,
-      availNext45: countAvailNext(calendar),
+      availNext45: countAvailNext(merged.calendar),
     };
   });
 }

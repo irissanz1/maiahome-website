@@ -12,7 +12,7 @@ import AvailabilityCalendar from "@/components/AvailabilityCalendar";
 import { ZONAS } from "@/lib/market";
 import { getBySlug, getProperties } from "@/lib/data";
 import { evaluate, statusLabel, type SearchInput } from "@/lib/availability";
-import { evaluateLive } from "@/lib/beds24-live";
+import { withLiveCalendar } from "@/lib/beds24-live";
 import { liveQuote } from "@/lib/quote";
 import PriceBreakdown from "@/components/PriceBreakdown";
 import { formatMoney, img, bedBreakdown, imageAlt, plainDescription, ratingJsonLd, tipoLabel } from "@/lib/format";
@@ -42,8 +42,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function StayDetailEn({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<SP> }) {
   const { slug } = await params;
   const sp = await searchParams;
-  const p = await getBySlug(slug);
-  if (!p) notFound();
+  const base = await getBySlug(slug);
+  if (!base) notFound();
+  // Calendario EN VIVO de Beds24 (máx. 90 s de antigüedad) sobre la caché: lo usan
+  // el estado de las fechas elegidas Y el calendario de la ficha.
+  const p = await withLiveCalendar(base, str(sp.checkout));
 
   const cur = p.currency;
   const search: SearchInput = {
@@ -51,7 +54,7 @@ export default async function StayDetailEn({ params, searchParams }: { params: P
     checkout: str(sp.checkout),
     guests: str(sp.guests) ? Number(str(sp.guests)) : undefined,
   };
-  const r = (await evaluateLive(p, search)) ?? evaluate(p, search);
+  const r = evaluate(p, search);
   const available = r.status === "disponible";
   // Real Beds24 quote (book-direct discount + cleaning + taxes) so the total
   // matches the checkout to the cent. null → plain view without breakdown.
