@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:28:50.516Z",
+  "generatedAt": "2026-12-30T18:56:21.156Z",
   "complete": true,
   "incompleteRooms": [],
   "rooms": {
@@ -2208,7 +2208,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "395664": {
       "beds24PropertyId": 182463,
@@ -4415,7 +4415,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "395667": {
       "beds24PropertyId": 182466,
@@ -6622,7 +6622,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "395668": {
       "beds24PropertyId": 182467,
@@ -8829,7 +8829,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "418925": {
       "beds24PropertyId": 194738,
@@ -11036,7 +11036,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "418926": {
       "beds24PropertyId": 194739,
@@ -13243,7 +13243,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "418927": {
       "beds24PropertyId": 194740,
@@ -15450,7 +15450,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "418928": {
       "beds24PropertyId": 194741,
@@ -17657,7 +17657,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "429088": {
       "beds24PropertyId": 200307,
@@ -19864,7 +19864,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "429313": {
       "beds24PropertyId": 200452,
@@ -19885,8 +19885,8 @@
           "price": 295
         },
         "2027-01-01": {
-          "available": true,
-          "numAvail": 1,
+          "available": false,
+          "numAvail": 0,
           "minStay": 1,
           "price": 293
         },
@@ -22071,7 +22071,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "429314": {
       "beds24PropertyId": 200453,
@@ -24278,7 +24278,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "461199": {
       "beds24PropertyId": 216896,
@@ -26485,7 +26485,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "462994": {
       "beds24PropertyId": 217773,
@@ -28692,7 +28692,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "466958": {
       "beds24PropertyId": 220105,
@@ -30899,7 +30899,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "469041": {
       "beds24PropertyId": 221189,
@@ -33106,7 +33106,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "472123": {
       "beds24PropertyId": 222112,
@@ -35313,7 +35313,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "489020": {
       "beds24PropertyId": 230828,
@@ -37520,7 +37520,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "489635": {
       "beds24PropertyId": 231191,
@@ -39727,7 +39727,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "489637": {
       "beds24PropertyId": 231193,
@@ -41934,7 +41934,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "489638": {
       "beds24PropertyId": 231194,
@@ -44141,7 +44141,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "494785": {
       "beds24PropertyId": 233801,
@@ -46348,7 +46348,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "506100": {
       "beds24PropertyId": 239803,
@@ -48555,7 +48555,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "506106": {
       "beds24PropertyId": 239805,
@@ -50762,7 +50762,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "506118": {
       "beds24PropertyId": 239813,
@@ -52969,7 +52969,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "506119": {
       "beds24PropertyId": 239814,
@@ -55176,7 +55176,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "506193": {
       "beds24PropertyId": 239877,
@@ -57383,7 +57383,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "506198": {
       "beds24PropertyId": 239880,
@@ -59590,7 +59590,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "625019": {
       "beds24PropertyId": 299461,
@@ -61797,7 +61797,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "625022": {
       "beds24PropertyId": 299463,
@@ -64004,7 +64004,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "625023": {
       "beds24PropertyId": 299464,
@@ -66211,7 +66211,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "625024": {
       "beds24PropertyId": 299465,
@@ -68418,7 +68418,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "626201": {
       "beds24PropertyId": 300033,
@@ -70625,7 +70625,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "626202": {
       "beds24PropertyId": 300034,
@@ -72832,7 +72832,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "626203": {
       "beds24PropertyId": 300035,
@@ -75039,7 +75039,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "626206": {
       "beds24PropertyId": 300038,
@@ -77246,7 +77246,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "639778": {
       "beds24PropertyId": 306961,
@@ -79453,7 +79453,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "669908": {
       "beds24PropertyId": 322312,
@@ -79648,50 +79648,50 @@
           "price": 322
         },
         "2027-01-30": {
-          "available": false,
-          "numAvail": 0,
+          "available": true,
+          "numAvail": 1,
           "minStay": 2,
           "price": 327
         },
         "2027-01-31": {
-          "available": false,
-          "numAvail": 0,
+          "available": true,
+          "numAvail": 1,
           "minStay": 1,
           "price": 310
         },
         "2027-02-01": {
-          "available": false,
-          "numAvail": 0,
+          "available": true,
+          "numAvail": 1,
           "minStay": 1,
           "price": 248
         },
         "2027-02-02": {
-          "available": false,
-          "numAvail": 0,
+          "available": true,
+          "numAvail": 1,
           "minStay": 1,
           "price": 266
         },
         "2027-02-03": {
-          "available": false,
-          "numAvail": 0,
+          "available": true,
+          "numAvail": 1,
           "minStay": 1,
           "price": 294
         },
         "2027-02-04": {
-          "available": false,
-          "numAvail": 0,
+          "available": true,
+          "numAvail": 1,
           "minStay": 1,
           "price": 350
         },
         "2027-02-05": {
-          "available": false,
-          "numAvail": 0,
+          "available": true,
+          "numAvail": 1,
           "minStay": 2,
           "price": 373
         },
         "2027-02-06": {
-          "available": false,
-          "numAvail": 0,
+          "available": true,
+          "numAvail": 1,
           "minStay": 2,
           "price": 373
         },
@@ -81660,7 +81660,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "704198": {
       "beds24PropertyId": 340718,
@@ -81678,7 +81678,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 223
+          "price": 120
         },
         "2027-01-01": {
           "available": true,
@@ -81894,7 +81894,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 306
+          "price": 307
         },
         "2027-02-06": {
           "available": true,
@@ -81942,7 +81942,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 324
+          "price": 323
         },
         "2027-02-14": {
           "available": true,
@@ -81978,7 +81978,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 350
+          "price": 349
         },
         "2027-02-20": {
           "available": true,
@@ -82080,7 +82080,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 179
+          "price": 178
         },
         "2027-03-09": {
           "available": true,
@@ -82110,7 +82110,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 287
+          "price": 286
         },
         "2027-03-14": {
           "available": true,
@@ -82146,7 +82146,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 295
+          "price": 296
         },
         "2027-03-20": {
           "available": true,
@@ -82176,19 +82176,19 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 252
+          "price": 251
         },
         "2027-03-25": {
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 255
+          "price": 254
         },
         "2027-03-26": {
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 283
+          "price": 282
         },
         "2027-03-27": {
           "available": true,
@@ -82218,7 +82218,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 197
+          "price": 196
         },
         "2027-04-01": {
           "available": true,
@@ -82278,7 +82278,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 225
+          "price": 226
         },
         "2027-04-11": {
           "available": true,
@@ -82440,7 +82440,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 203
+          "price": 204
         },
         "2027-05-08": {
           "available": true,
@@ -82686,7 +82686,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 173
+          "price": 172
         },
         "2027-06-18": {
           "available": true,
@@ -83064,7 +83064,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 191
+          "price": 190
         },
         "2027-08-20": {
           "available": true,
@@ -83106,13 +83106,13 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 188
+          "price": 187
         },
         "2027-08-27": {
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 213
+          "price": 214
         },
         "2027-08-28": {
           "available": true,
@@ -83232,7 +83232,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 237
+          "price": 236
         },
         "2027-09-17": {
           "available": true,
@@ -83484,7 +83484,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 793
+          "price": 792
         },
         "2027-10-29": {
           "available": true,
@@ -83496,7 +83496,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 2,
-          "price": 955
+          "price": 954
         },
         "2027-10-31": {
           "available": true,
@@ -83508,7 +83508,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 955
+          "price": 956
         },
         "2027-11-02": {
           "available": true,
@@ -83634,7 +83634,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 233
+          "price": 234
         },
         "2027-11-23": {
           "available": true,
@@ -83670,7 +83670,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 229
+          "price": 230
         },
         "2027-11-29": {
           "available": true,
@@ -83694,7 +83694,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 262
+          "price": 261
         },
         "2027-12-03": {
           "available": true,
@@ -83856,7 +83856,7 @@
           "available": true,
           "numAvail": 1,
           "minStay": 1,
-          "price": 373
+          "price": 374
         },
         "2027-12-30": {
           "available": true,
@@ -83867,7 +83867,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "704200": {
       "beds24PropertyId": 340720,
@@ -86074,7 +86074,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "704201": {
       "beds24PropertyId": 340721,
@@ -88281,7 +88281,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "715030": {
       "beds24PropertyId": 346349,
@@ -90488,7 +90488,7 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     },
     "740707": {
       "beds24PropertyId": 359294,
@@ -92695,12 +92695,12 @@
       },
       "complete": true,
       "days": 366,
-      "updatedAt": "2026-12-30T11:28:50.516Z"
+      "updatedAt": "2026-12-30T18:56:21.156Z"
     }
   },
   "bookingsOverlay": {
-    "appliedAt": "2026-12-30T11:34:12.526Z",
-    "bookings": 88,
+    "appliedAt": "2026-12-30T19:06:02.783Z",
+    "bookings": 87,
     "reconstructed": 0
   }
 }
